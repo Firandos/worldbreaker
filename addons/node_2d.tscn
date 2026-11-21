@@ -1,3 +1,7 @@
 [gd_scene format=3 uid="uid://dq6vx1uuqt8r"]
 
 [node name="Node2D" type="Node2D" unique_id=608561551]
+
+[node name="apanel" type="Panel" parent="." unique_id=1495653638]
+offset_right = 151.0
+offset_bottom = 124.0
