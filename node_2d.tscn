@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dns7asnegu5g" path="res://player_character.gd" id="1_0e48y"]
 [ext_resource type="PackedScene" uid="uid://cai6g8p2tuwkp" path="res://clock.tscn" id="1_epypp"]
 [ext_resource type="Texture2D" uid="uid://cdsqs623xbtq" path="res://Sprite1.png" id="2_epypp"]
+[ext_resource type="Script" uid="uid://b815b34nmycmb" path="res://popup.gd" id="4_0hol4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0hol4"]
 size = Vector2(12, 16)
@@ -194,8 +195,23 @@ animations = [{
 
 [node name="Home Base" parent="." unique_id=1409987038 instance=ExtResource("1_epypp")]
 
+[node name="Label" type="Label" parent="." unique_id=1979965230]
+anchors_preset = -1
+anchor_left = 0.425
+anchor_top = 0.34
+anchor_right = 0.425
+anchor_bottom = 0.34
+offset_left = -19.600006
+offset_top = -11.320007
+offset_right = 20.399994
+offset_bottom = 11.679993
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
 [node name="PlayerCharacter" type="CharacterBody2D" parent="." unique_id=688812587]
-position = Vector2(241, 128)
+position = Vector2(420, 236)
 motion_mode = 1
 script = ExtResource("1_0e48y")
 
@@ -213,3 +229,10 @@ texture_filter = 1
 position = Vector2(0, -4)
 sprite_frames = SubResource("SpriteFrames_q6r6c")
 animation = &"right_walking"
+
+[node name="Popup" type="Popup" parent="PlayerCharacter" unique_id=493269242]
+script = ExtResource("4_0hol4")
+
+[node name="Label" type="Label" parent="PlayerCharacter/Popup" unique_id=1326124787]
+offset_right = 40.0
+offset_bottom = 23.0
