@@ -1,0 +1,25 @@
+-Player tracks own location on world map, have them cause tiles to react rather than tiles checking on their own
+
+-Instances - use ship to move to new scene
+
+-Menus
+
+-Multiplayer - have spawning nodes of the ship
+
+-Inventory
+
+New tile system
+     -Placeable buildings?
+     -Potentially procedurally generated maps, probably just for dungeons
+
+Gameplay loop
+     -'Farms' in consistent planet
+     -'Dungeons' ie explorable planets
+
+Story
+     -To be written down but major plot points are planned
+     -NPCs
+
+Art and sound
+     -Continue making lower quality assets myself for pixel art, try and make it so cam at least be swapped out
+     -Don't even try on the music. I should know this but its written down because im absolutely gonna try at some point and it woll mostly be a waste of time. SFX can maybe be done by me
